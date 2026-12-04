@@ -1,5 +1,8 @@
 # Maturin을 사용한 rust-python-binding
 
+[![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![License](https://img.shields.io/github/license/partrita/rust-python-binding.svg)](https://github.com/partrita/rust-python-binding/blob/main/LICENSE)
+
 이전에는 pyo3-pack으로 알려졌던 Maturin은 최소한의 설정으로 pyo3, cffi, uniffi 바인딩뿐만 아니라 Rust 바이너리를 파이썬 패키지로 빌드하고 게시할 수 있게 해줍니다. Windows, Linux, macOS 및 FreeBSD에서 파이썬 3.8 이상을 위한 휠 빌드를 지원하며, PyPI에 업로드할 수 있고 기본적인 PyPy 및 GraalPy 지원 기능을 갖추고 있습니다.
 
 ## 설치법
